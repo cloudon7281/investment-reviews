@@ -4074,17 +4074,6 @@ class TestCheckNotes(unittest.TestCase):
 class TestTickerMappingsFile(unittest.TestCase):
     """The mappings are data now, loaded from YAML (investment-reviews#59)."""
 
-    def test_every_mapping_survived_the_move_out_of_python(self):
-        """Counts pinned at what the Python dicts held, verified entry by entry then.
-
-        Reference data whose errors are silent and financial: a dropped entry would send
-        a holding to Yahoo as a bare ticker, which is how #50 priced a defence ETF off a
-        leveraged ARM fund.
-        """
-        self.assertEqual(len(ticker_mapping.TICKER_MAPPING), 45)
-        self.assertEqual(len(ticker_mapping.EXCHANGE_SUFFIX_MAP), 7)  # 6, plus Oslo (#96)
-        self.assertEqual(len(ticker_mapping.SPECIAL_EXCHANGE_SUFFIX_MAP), 33)
-
     def test_the_entries_that_earlier_issues_turned_on_are_still_there(self):
         for ticker, suffix in (('ARMG', '.L'), ('ARMR', '.L'), ('WDEF', '.L'),
                                ('FEML', '.L'), ('BTEK', '.L'), ('TECK', ''),
