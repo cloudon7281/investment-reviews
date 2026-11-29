@@ -133,6 +133,9 @@ ticker_suffixes:
   DRO:
     note: DRO is DRO.AX in Sydney
     suffix: .AX
+  EOS:
+    note: EOS is EOS.AX in Sydney (Electro Optic Systems); bare EOS is a US fund
+    suffix: .AX
   FEML:
     note: FEML is FEML.L in London (GG00B4L0PD47)
     suffix: .L

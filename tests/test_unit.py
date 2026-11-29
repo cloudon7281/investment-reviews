@@ -4083,12 +4083,12 @@ class TestTickerMappingsFile(unittest.TestCase):
         """
         self.assertEqual(len(ticker_mapping.TICKER_MAPPING), 45)
         self.assertEqual(len(ticker_mapping.EXCHANGE_SUFFIX_MAP), 7)  # 6, plus Oslo (#96)
-        self.assertEqual(len(ticker_mapping.SPECIAL_EXCHANGE_SUFFIX_MAP), 33)
+        self.assertEqual(len(ticker_mapping.SPECIAL_EXCHANGE_SUFFIX_MAP), 34)
 
     def test_the_entries_that_earlier_issues_turned_on_are_still_there(self):
         for ticker, suffix in (('ARMG', '.L'), ('ARMR', '.L'), ('WDEF', '.L'),
                                ('FEML', '.L'), ('BTEK', '.L'), ('TECK', ''),
-                               ('DRO', '.AX')):
+                               ('DRO', '.AX'), ('EOS', '.AX')):
             with self.subTest(ticker=ticker):
                 self.assertEqual(ticker_mapping.SPECIAL_EXCHANGE_SUFFIX_MAP[ticker], suffix)
         self.assertEqual(ticker_mapping.TICKER_MAPPING['Jupiter India'], '0P00018LFD.L')
