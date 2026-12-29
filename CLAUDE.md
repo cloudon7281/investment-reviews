@@ -23,6 +23,8 @@ and, when the change touches those concepts:
 - cross-host-interaction-model.md - which shape a cross-host interaction should have
 - published-state-interface.md - producing or consuming published state
 
+Before operating a running service - running a job or a backup, redeploying, restoring, rotating a secret - search that service's docs/operations.md, and the operations.md of the platform service that does the work (tier-1-kicker for scheduled jobs, backup-infra for backups, deployd for deploys). Read the source only when the document does not answer.
+
 Cite these documents by name and heading rather than by section number. The numbers move; the headings are what a reader can find.
 
 # Development location
